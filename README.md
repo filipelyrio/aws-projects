@@ -23,7 +23,11 @@ Este repositório reúne projetos práticos desenvolvidos para aprofundar o conh
 
 | Projeto | Serviços AWS | Descrição | Status |
 |---------|-------------|-----------|--------|
-| Em breve... | — | — | 🔜 |
+| [01 — VPC](./01-vpc/) | VPC, Subnets, IGW, NAT Gateway | VPC multi-AZ com subnets públicas e privadas via Terraform | ✅ Concluído |
+| 02 — Serverless | Lambda, API Gateway | — | 🔜 |
+| 03 — CI/CD | CodePipeline, CodeBuild | — | 🔜 |
+| 04 — EKS | EKS, EC2, Terraform | — | 🔜 |
+| 05 — Multi-conta | AWS Organizations, IAM | — | 🔜 |
 
 ---
 
@@ -40,7 +44,7 @@ Este repositório reúne projetos práticos desenvolvidos para aprofundar o conh
 
 ## 🧭 Roadmap
 
-- [ ] Projeto 1 — VPC com subnets públicas e privadas
+- [x] Projeto 1 — VPC com subnets públicas e privadas
 - [ ] Projeto 2 — Serverless com Lambda + API Gateway
 - [ ] Projeto 3 — Pipeline CI/CD com CodePipeline
 - [ ] Projeto 4 — EKS Cluster com Terraform
@@ -52,6 +56,9 @@ Este repositório reúne projetos práticos desenvolvidos para aprofundar o conh
 
 \`\`\`
 aws-projects/
+├── 📁 01-vpc/
+│   ├── 📄 README.md
+│   └── 📁 terraform/
 ├── 📁 project-name/
 │   ├── 📄 README.md        # Documentação do projeto
 │   ├── 📁 terraform/       # Código IaC
