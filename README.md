@@ -15,7 +15,7 @@
 
 ## 📋 Sobre
 
-Este repositório reúne projetos práticos desenvolvidos para aprofundar o conhecimento em **Amazon Web Services (AWS)**, cobrindo serviços essenciais, boas práticas de segurança, automação com **Infrastructure as Code (IaC)** e arquiteturas modernas na nuvem.
+Projetos desenvolvidos com serviços da **Amazon Web Services (AWS)**, utilizando **Infrastructure as Code (IaC)**, automação e boas práticas de segurança e arquitetura em nuvem.
 
 ---
 
@@ -23,11 +23,7 @@ Este repositório reúne projetos práticos desenvolvidos para aprofundar o conh
 
 | Projeto | Serviços AWS | Descrição | Status |
 |---------|-------------|-----------|--------|
-| [01 — VPC](./01-vpc/) | VPC, Subnets, IGW, NAT Gateway | VPC multi-AZ com subnets públicas e privadas via Terraform | ✅ Concluído |
-| 02 — Serverless | Lambda, API Gateway | — | 🔜 |
-| 03 — CI/CD | CodePipeline, CodeBuild | — | 🔜 |
-| 04 — EKS | EKS, EC2, Terraform | — | 🔜 |
-| 05 — Multi-conta | AWS Organizations, IAM | — | 🔜 |
+| Em breve... | — | — | 🔜 |
 
 ---
 
@@ -44,7 +40,7 @@ Este repositório reúne projetos práticos desenvolvidos para aprofundar o conh
 
 ## 🧭 Roadmap
 
-- [x] Projeto 1 — VPC com subnets públicas e privadas
+- [ ] Projeto 1 — VPC com subnets públicas e privadas
 - [ ] Projeto 2 — Serverless com Lambda + API Gateway
 - [ ] Projeto 3 — Pipeline CI/CD com CodePipeline
 - [ ] Projeto 4 — EKS Cluster com Terraform
@@ -54,18 +50,15 @@ Este repositório reúne projetos práticos desenvolvidos para aprofundar o conh
 
 ## 📂 Estrutura do Repositório
 
-\`\`\`
+```
 aws-projects/
-├── 📁 01-vpc/
-│   ├── 📄 README.md
-│   └── 📁 terraform/
 ├── 📁 project-name/
-│   ├── 📄 README.md        # Documentação do projeto
-│   ├── 📁 terraform/       # Código IaC
-│   ├── 📁 src/             # Código da aplicação
-│   └── 📁 docs/            # Diagramas e anotações
+│   ├── 📄 README.md
+│   ├── 📁 terraform/
+│   ├── 📁 src/
+│   └── 📁 docs/
 └── 📄 README.md
-\`\`\`
+```
 
 ---
 
@@ -73,7 +66,7 @@ aws-projects/
 
 | Repositório | Descrição |
 |-------------|-----------|
-| [☁️ GCP Projects](https://github.com/filipelyrio/cloud-engineer-portfolio) | Projetos práticos na Google Cloud Platform |
+| [☁️ GCP Projects](https://github.com/filipelyrio/cloud-engineer-portfolio) | Projetos na Google Cloud Platform |
 | [🤖 Generative AI](https://github.com/filipelyrio/GenerativeAI) | Exploração de IA Generativa |
 | [📊 Data Science](https://github.com/filipelyrio/Data_Science) | Projetos de Ciência de Dados |
 
